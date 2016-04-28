@@ -23,3 +23,12 @@ Here are some alternatives reported through the [gitter channel](https://gitter.
 * https://www.nordicchoicehotels.com/transformation/?hotelId=7504
 * http://p-hotels.no/ (reasonably priced single, double, triple and quadruple rooms.. sharing is caring people)
 * http://www.theapartmentscompany.no/ (apartment hotel, good for sharing)
+
+### Sharing
+
+#### I have a room to share (add your contact details below)
+* Your Name
+
+#### I don't have a room, but would love to share (add your contact details below)
+* Your Name
+
