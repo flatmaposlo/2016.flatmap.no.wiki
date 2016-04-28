@@ -18,6 +18,6 @@ Other hotels may be affected too, so make sure you check with your hotel that ev
 
 ### Alternatives
 If your hotel is affected, fear not!
-Here are some alternatives reported through the [https://gitter.im/flatmaposlo/2016.flatmap.no](gitter channel)
-* [https://www.nordicchoicehotels.com/transformation/?hotelId=7504]()
+Here are some alternatives reported through the [gitter channel](https://gitter.im/flatmaposlo/2016.flatmap.no)
+* https://www.nordicchoicehotels.com/transformation/?hotelId=7504
 
