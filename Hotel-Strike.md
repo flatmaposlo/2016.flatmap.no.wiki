@@ -23,6 +23,7 @@ Here are some alternatives reported through the [gitter channel](https://gitter.
 * https://www.nordicchoicehotels.com/transformation/?hotelId=7504
 * http://p-hotels.no/ (reasonably priced single, double, triple and quadruple rooms.. sharing is caring people)
 * http://www.theapartmentscompany.no/ (apartment hotel, good for sharing)
+* http://www.frognerhouse.no/ (apartment hotel)
 
 ### Sharing
 
