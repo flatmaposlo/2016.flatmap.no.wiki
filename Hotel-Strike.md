@@ -31,7 +31,6 @@ If they don't, try calling their central service line https://www.radissonblu.co
 If your hotel is affected, fear not!
 Here are some alternatives reported through the [gitter channel](https://gitter.im/flatmaposlo/2016.flatmap.no)
 * https://www.airbnb.com/s/Oslo--Norway
-* https://www.nordicchoicehotels.com/transformation/?hotelId=7504
 * http://p-hotels.no/ (reasonably priced single, double, triple and quadruple rooms.. sharing is caring people)
 * http://www.theapartmentscompany.no/ (apartment hotel, good for sharing)
 * http://www.frognerhouse.no/ (apartment hotel)
