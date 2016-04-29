@@ -29,10 +29,14 @@ If they don't, try calling their central service line https://www.radissonblu.co
 
 ### Alternatives
 If your hotel is affected, fear not!
-Here are some alternatives reported through the [gitter channel](https://gitter.im/flatmaposlo/2016.flatmap.no)
-* https://www.airbnb.com/s/Oslo--Norway
+
+http://www.theapartmentscompany.no/ told us they have available apartments from Sunday.
+Should be cheaper than an hotel per person, in particular for the larger ones which can be shared.
+Get in touch with us on gitter, and we'll put you in contact with the correct people, or help you find someone to share an apartment with.
+
+Here are some other alternatives reported through the [gitter channel](https://gitter.im/flatmaposlo/2016.flatmap.no)
+* https://www.airbnb.com/s/Oslo--Norway (prices are currently rising due to demand)
 * http://p-hotels.no/ (reasonably priced single, double, triple and quadruple rooms.. sharing is caring people)
-* http://www.theapartmentscompany.no/ (apartment hotel, good for sharing)
 * http://www.frognerhouse.no/ (apartment hotel)
 * http://sagahoteloslo.no/
 
