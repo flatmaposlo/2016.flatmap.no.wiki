@@ -16,6 +16,17 @@ The leftmost column with "Oslo" is the section you should be looking at.
 The rightmost column is number of people on strike for that hotel.
 Other hotels may be affected too, so make sure you check with your hotel that everything is ok.
 
+### Contact you hotel!
+Do it, they may have cancelled your reservation without notifying you.
+
+#### Scandic Holberg
+Closed, and does not answer the phone.
+Call their central service line https://www.scandichotels.com/customer-service (+46 8 517 517 20)
+
+#### Radisson Blu Holberg
+Closed, and may not answer the phone.
+If they don't, try calling their central service line https://www.radissonblu.com/en/contact-us
+
 ### Alternatives
 If your hotel is affected, fear not!
 Here are some alternatives reported through the [gitter channel](https://gitter.im/flatmaposlo/2016.flatmap.no)
