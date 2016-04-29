@@ -23,7 +23,7 @@ Do it, they may have cancelled your reservation without notifying you.
 Closed, and does not answer the phone.
 Call their central service line https://www.scandichotels.com/customer-service (+46 8 517 517 20)
 
-#### Radisson Blu Holberg
+#### Radisson Blu {Holberg, Plaza, Scandinavia}
 Closed, and may not answer the phone.
 If they don't, try calling their central service line https://www.radissonblu.com/en/contact-us
 
