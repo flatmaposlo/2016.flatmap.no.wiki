@@ -34,6 +34,7 @@ Here are some alternatives reported through the [gitter channel](https://gitter.
 * http://p-hotels.no/ (reasonably priced single, double, triple and quadruple rooms.. sharing is caring people)
 * http://www.theapartmentscompany.no/ (apartment hotel, good for sharing)
 * http://www.frognerhouse.no/ (apartment hotel)
+* http://sagahoteloslo.no/
 
 ### Sharing
 
